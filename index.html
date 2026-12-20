@@ -1428,16 +1428,16 @@
           </div>
           <ul class="lineage-list">
             <li>
-              <div class="lineage-place"><span>Parma &amp; Piacenza</span><span>2001</span></div>
-              <div class="lineage-role">Narrow upright <code>ss08</code> proportions from Fabrizio Schiavi's Pragmata lineage.</div>
-            </li>
-            <li>
               <div class="lineage-place"><span>Haarlem &amp; The Hague</span><span>1999</span></div>
               <div class="lineage-role">Contour surgery via Just van Rossum's Dutch <code>fontTools</code> toolkit.</div>
             </li>
             <li>
               <div class="lineage-place"><span>FreeType Auto-Hinter</span><span>2000</span></div>
               <div class="lineage-role">Bytecode-free vertical grid fitting born of the 1999 patent dispute.</div>
+            </li>
+            <li>
+              <div class="lineage-place"><span>Parma &amp; Piacenza</span><span>2001</span></div>
+              <div class="lineage-role">Narrow upright <code>ss08</code> proportions from Fabrizio Schiavi's Pragmata lineage.</div>
             </li>
             <li>
               <div class="lineage-place"><span>Parametric Matrix</span><span>2015</span></div>
@@ -1497,7 +1497,31 @@
           <h3>Four typographic traditions, gathered into a single 550-unit cell</h3>
 
           <div class="heritage-item">
-            <div class="heritage-kicker">01 // Parma &amp; Piacenza, Italy -- The Upright Proportion (2001)</div>
+            <div class="heritage-kicker">01 // Haarlem &amp; The Hague, The Netherlands -- Dutch Outline Surgery (1999)</div>
+            <p>
+              Diana's twenty-four transferred punctuation marks are decomposed and seated directly
+              into the Regular and Bold glyph tables using <code>fontTools</code>, created in 1999
+              by Dutch type designer Just van Rossum (younger brother of Python creator Guido van
+              Rossum). No external GUI editor touches the binary, leaving line metrics and
+              fixed-pitch flags untouched.
+            </p>
+          </div>
+
+          <div class="heritage-item">
+            <div class="heritage-kicker">02 // FreeType Auto-Hinter -- Why Zero Hints Beats Mixed Hints (2000)</div>
+            <p>
+              After Apple's 1999 TrueType patent notice led FreeType's authors -- David Turner,
+              Robert Wilhelm, and Werner Lemberg -- to build a bytecode-free auto-hinter for
+              FreeType 2.0 (later rewritten into <code>autofit</code>), they created the vertical
+              grid fitter Diana depends on today. Existing PragmataPro clones modify punctuation
+              after running <code>ttfautohint</code>, stranding four to twenty-four marks unhinted
+              inside hinted files. By omitting bytecode altogether, every glyph in Diana enters
+              FreeType on equal terms.
+            </p>
+          </div>
+
+          <div class="heritage-item">
+            <div class="heritage-kicker">03 // Parma &amp; Piacenza, Italy -- The Upright Proportion (2001)</div>
             <p>
               Diana inherits its compact geometry through Iosevka's <code>ss08</code> lineage, which
               traces directly to Fabrizio Schiavi -- trained at Parma's Istituto d'Arte Paolo Toschi
@@ -1508,38 +1532,14 @@
           </div>
 
           <div class="heritage-item">
-            <div class="heritage-kicker">02 // Parametric Matrix -- Two Extra Weights Compiled, Then Retired (2015)</div>
+            <div class="heritage-kicker">04 // Parametric Matrix -- Two Extra Weights Compiled, Then Retired (2015)</div>
             <p>
               Built on Belleve Invis's parametric TypeScript engine (founded 2015, release 34.9.2),
               every curve is generated mathematically rather than drawn once. Because a 425-weight
               letter reads comfortably at twenty pixels while a 425-weight colon or brace looks
               faintly thin, two separate donor masters -- SemiBold 600 and Black 900 -- are compiled
-              solely for twenty-four ASCII marks, after which their remaining glyphs are retired to
-              archive.
-            </p>
-          </div>
-
-          <div class="heritage-item">
-            <div class="heritage-kicker">03 // Haarlem &amp; The Hague, The Netherlands -- Dutch Outline Surgery (1999)</div>
-            <p>
-              Each of the twenty-four punctuation marks is decomposed and seated into the Regular
-              and Bold glyph tables using <code>fontTools</code>, created in 1999 by Dutch type
-              designer Just van Rossum (younger brother of Python creator Guido van Rossum). No
-              external GUI editor touches the binary, leaving line metrics and fixed-pitch flags
-              untouched.
-            </p>
-          </div>
-
-          <div class="heritage-item">
-            <div class="heritage-kicker">04 // FreeType Auto-Hinter -- Why Zero Hints Beats Mixed Hints (2000)</div>
-            <p>
-              After Apple's 1999 TrueType patent notice led FreeType's authors -- David Turner,
-              Robert Wilhelm, and Werner Lemberg -- to build a bytecode-free auto-hinter for
-              FreeType 2.0 (later rewritten into <code>autofit</code>), they created the vertical
-              grid fitter Diana depends on today. Existing PragmataPro clones modify punctuation
-              after running <code>ttfautohint</code>, stranding four to twenty-four marks unhinted
-              inside hinted files. By omitting bytecode altogether, every glyph in Diana enters
-              FreeType on equal terms.
+              solely for those twenty-four ASCII marks, after which their remaining glyphs are
+              retired to archive.
             </p>
           </div>
         </div>
@@ -1751,7 +1751,7 @@
           <img src="./assets/img/master-seal.jpg" alt="Open pale paulownia kiribako box lined in pleated dark charcoal-plum silk cradling a handcrafted Moso bamboo and brushed-steel archival USB drive, three metal letterpress sorts, and a signed Thank you for typing with DIANA-550 leaflet numbered Serial # 0001">
           <figcaption>
             <span class="fig-id">FIG. 03 // ARCHIVE PRESENTATION</span>
-            <span>Hand-finished Moso bamboo archive drive and reference sorts in pleated silk beside the signed Serial # 0001 leaflet.</span>
+            <span>Hand-finished Moso bamboo USB archive drive and reference sorts in pleated silk beside the signed Serial # 0001 leaflet.</span>
           </figcaption>
         </figure>
 
