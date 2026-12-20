@@ -1,0 +1,107 @@
+/* Shared @font-face declarations for the Diana typography prototypes. */
+
+@font-face {
+  font-family: "Diana";
+  src: url("./fonts/Diana-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Diana";
+  src: url("./fonts/Diana-Italic.woff") format("woff");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Diana";
+  src: url("./fonts/Diana-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Diana";
+  src: url("./fonts/Diana-BoldItalic.woff") format("woff");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Unpatched pre-graft Diana masters (stock 425/800 punctuation) for live X-ray toggle. */
+@font-face {
+  font-family: "DianaRaw";
+  src: url("./fonts/DianaRaw-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DianaRaw";
+  src: url("./fonts/DianaRaw-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Companion open-source display and editorial faces. */
+@font-face {
+  font-family: "InterWeb";
+  src: url("./fonts/Inter.woff") format("woff");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "InterWeb";
+  src: url("./fonts/Inter-Italic.woff") format("woff");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PlexCondWeb";
+  src: url("./fonts/IBMPlexSansCondensed-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PlexCondWeb";
+  src: url("./fonts/IBMPlexSansCondensed-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PlexCondWeb";
+  src: url("./fonts/IBMPlexSansCondensed-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ShipporiWeb";
+  src: url("./fonts/ShipporiMincho-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ShipporiWeb";
+  src: url("./fonts/ShipporiMincho-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
