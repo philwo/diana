@@ -1436,7 +1436,7 @@
               <div class="lineage-role">Contour surgery via Just van Rossum's Dutch <code>fontTools</code> toolkit.</div>
             </li>
             <li>
-              <div class="lineage-place"><span>FreeType Autofit</span><span>1996</span></div>
+              <div class="lineage-place"><span>FreeType Auto-Hinter</span><span>2000</span></div>
               <div class="lineage-role">Bytecode-free vertical grid fitting born of the 1999 patent dispute.</div>
             </li>
             <li>
@@ -1531,14 +1531,15 @@
           </div>
 
           <div class="heritage-item">
-            <div class="heritage-kicker">04 // The 1999 Bytecode Dispute -- Why Zero Hints Beats Mixed Hints (1996)</div>
+            <div class="heritage-kicker">04 // FreeType Auto-Hinter -- Why Zero Hints Beats Mixed Hints (2000)</div>
             <p>
-              When TrueType hinting patents forced FreeType's authors -- David Turner, Robert
-              Wilhelm, and Werner Lemberg -- to design a bytecode-free auto-hinter in 1999, they
-              created the vertical autofitter Diana depends on today. Existing PragmataPro clones
-              modify punctuation after running <code>ttfautohint</code>, stranding four to
-              twenty-four marks unhinted inside hinted files. By omitting bytecode altogether, every
-              glyph in Diana enters FreeType on equal terms.
+              After Apple's 1999 TrueType patent notice led FreeType's authors -- David Turner,
+              Robert Wilhelm, and Werner Lemberg -- to build a bytecode-free auto-hinter for
+              FreeType 2.0 (later rewritten into <code>autofit</code>), they created the vertical
+              grid fitter Diana depends on today. Existing PragmataPro clones modify punctuation
+              after running <code>ttfautohint</code>, stranding four to twenty-four marks unhinted
+              inside hinted files. By omitting bytecode altogether, every glyph in Diana enters
+              FreeType on equal terms.
             </p>
           </div>
         </div>
