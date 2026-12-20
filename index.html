@@ -1249,34 +1249,20 @@
     }
 
     .round-stamp {
-      width: 60px;
-      height: 60px;
-      border-radius: 50%;
-      border: 2px solid var(--hanko);
-      color: var(--hanko);
+      width: 62px;
+      height: 62px;
       display: flex;
-      flex-direction: row-reverse;
       align-items: center;
       justify-content: center;
-      gap: 3px;
-      font-family: "ShipporiWeb", serif;
-      font-weight: 700;
       transform: rotate(-7deg);
-      background: rgba(166, 43, 33, 0.05);
-      box-shadow: inset 0 0 0 2px #fcf9f0, inset 0 0 0 3px rgba(166, 43, 33, 0.45);
       flex-shrink: 0;
     }
 
-    .round-stamp .stamp-col {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      line-height: 1.05;
+    .shiso-stamp-svg {
+      width: 62px;
+      height: 62px;
+      display: block;
     }
-
-    .round-stamp .col-r { font-size: 14px; gap: 2px; }
-    .round-stamp .col-l { font-size: 12.5px; gap: 0; }
 
     /* Traditional Japanese print colophon (奥付). */
     .colophon {
@@ -1829,9 +1815,26 @@
                   <div class="sig-line">Chief Typographic Inspector</div>
                 </div>
 
-                <div class="round-stamp" aria-label="Philipp Katakana hanko stamp (フィリップ)">
-                  <span class="stamp-col col-r"><span>フ</span><span>ィ</span></span>
-                  <span class="stamp-col col-l"><span>リ</span><span>ッ</span><span>プ</span></span>
+                <div class="round-stamp">
+                  <svg class="shiso-stamp-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Shiso leaf hanko stamp">
+                    <circle cx="60" cy="60" r="55" fill="rgba(166, 43, 33, 0.05)" stroke="#a62b21" stroke-width="4.2"/>
+                    <circle cx="60" cy="60" r="50.2" fill="none" stroke="rgba(166, 43, 33, 0.42)" stroke-width="1.2"/>
+                    <g transform="rotate(-5 60 60)">
+                      <path d="M58.00 87.50 Q58.80 95.50 56.60 102.00 L59.50 102.80 Q61.50 95.80 62.00 87.50 Z" fill="#a62b21"/>
+                      <path d="M60.00 89.00 C69.10 93.80 77.72 88.70 76.74 84.50 Q86.37 81.60 89.64 77.95 Q87.04 77.80 86.22 77.00 Q93.62 73.94 95.35 70.16 Q90.37 69.95 88.65 69.12 Q96.20 65.90 96.83 61.99 Q90.80 61.73 88.66 60.88 Q95.49 57.65 95.21 53.74 Q88.93 53.48 86.68 52.62 Q92.19 49.40 91.12 45.49 Q85.30 45.24 83.19 44.38 Q86.95 41.31 85.30 37.53 Q80.46 37.33 78.67 36.50 Q79.95 33.44 76.05 29.66 Q72.37 29.45 70.97 28.62 C69.83 24.50 63.16 19.25 60.00 14.00 C57.31 19.25 51.16 24.50 50.35 28.62 Q49.00 29.45 45.42 29.66 Q41.74 33.44 43.29 36.50 Q41.54 37.33 36.78 37.53 Q35.29 41.31 39.23 44.38 Q37.15 45.24 31.37 45.49 Q30.40 49.40 35.97 52.62 Q33.73 53.48 27.46 53.74 Q27.16 57.65 33.91 60.88 Q31.75 61.73 25.67 61.99 Q26.17 65.90 33.50 69.12 Q31.73 69.95 26.66 70.16 Q28.17 73.94 35.24 77.00 Q34.35 77.80 31.64 77.95 Q34.62 81.60 43.85 84.50 C42.86 88.70 50.90 93.80 60.00 89.00 Z" fill="#a62b21"/>
+                      <path d="M58.55 89.50 Q60.28 55.25 60.37 22.25 Q62.38 55.25 61.45 89.50 Z" fill="#fcf9f0"/>
+                      <path d="M60.39 83.00 Q46.46 79.81 38.18 70.25" stroke="#fcf9f0" stroke-width="1.80" stroke-linecap="round" fill="none"/>
+                      <path d="M60.45 81.88 Q75.38 78.69 84.12 69.12" stroke="#fcf9f0" stroke-width="1.80" stroke-linecap="round" fill="none"/>
+                      <path d="M60.87 74.00 Q43.27 69.73 36.82 58.25" stroke="#fcf9f0" stroke-width="1.75" stroke-linecap="round" fill="none"/>
+                      <path d="M60.93 72.88 Q79.06 68.61 85.62 57.12" stroke="#fcf9f0" stroke-width="1.75" stroke-linecap="round" fill="none"/>
+                      <path d="M61.25 62.75 Q44.06 58.48 40.31 47.00" stroke="#fcf9f0" stroke-width="1.60" stroke-linecap="round" fill="none"/>
+                      <path d="M61.27 61.62 Q78.42 57.35 81.74 45.87" stroke="#fcf9f0" stroke-width="1.60" stroke-linecap="round" fill="none"/>
+                      <path d="M61.32 51.50 Q47.13 47.77 45.59 37.25" stroke="#fcf9f0" stroke-width="1.40" stroke-linecap="round" fill="none"/>
+                      <path d="M61.31 50.38 Q75.03 46.64 75.78 36.12" stroke="#fcf9f0" stroke-width="1.40" stroke-linecap="round" fill="none"/>
+                      <path d="M61.12 41.00 Q51.53 38.35 52.46 29.75" stroke="#fcf9f0" stroke-width="1.20" stroke-linecap="round" fill="none"/>
+                      <path d="M61.09 39.88 Q70.04 37.22 68.08 28.62" stroke="#fcf9f0" stroke-width="1.20" stroke-linecap="round" fill="none"/>
+                    </g>
+                  </svg>
                 </div>
               </div>
             </div>
@@ -1848,8 +1851,9 @@
         </div>
         <p class="colophon-prose">
           Assembled deterministically from Iosevka 34.9.2 and SymbolsNerdFontMono 3.5.1 using
-          Python scripts in <code>~/src/fonts</code>. Issued in a run of one copy for daily
-          terminal work and polite demonstration to friends who insist monospace fonts look alike.
+          Python scripts in <code>~/src/fonts</code> generated by Antigravity's Neon.<br><br>
+          Issued in a run of one copy for daily terminal work and polite trolling of my friend
+          @codesuki, who insists all monospace fonts look alike and real coders use proportional fonts.
         </p>
       </div>
       <div class="colophon-crest">
